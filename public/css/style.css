@@ -1,0 +1,27 @@
+/* 基础变量 */
+:root {
+  --green-primary: #22c55e;
+  --green-dark: #16a34a;
+  --green-bg: #f0fdf4;
+  --gray-50: #f9fafb;
+  --gray-100: #f3f4f6;
+  --gray-200: #e5e7eb;
+  --gray-300: #d1d5db;
+  --gray-600: #4b5563;
+  --gray-700: #374151;
+  --gray-800: #1f2937;
+  --white: #ffffff;
+  --radius: 12px;
+  --radius-sm: 8px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: "Segoe UI", "PingFang SC", sans-serif; background: var(--gray-50); color: var(--gray-800); min-height: 100vh; display: flex; flex-direction: column; }
+.header { background: linear-gradient(135deg, var(--green-primary) 0%, var(--green-dark) 100%); color: var(--white); padding: 2rem; text-align: center; }
+.main { flex: 1; max-width: 900px; margin: 0 auto; padding: 2rem; width: 100%; }
+.upload-zone { border: 2px dashed var(--gray-300); border-radius: var(--radius); background: var(--white); padding: 3rem; text-align: center; cursor: pointer; }
+.upload-zone:hover { border-color: var(--green-primary); background: var(--green-bg); }
+.settings-section { background: var(--white); border-radius: var(--radius); padding: 1.5rem; margin: 2rem 0; }
+.btn { padding: 0.75rem 2rem; border-radius: var(--radius-sm); font-size: 1rem; font-weight: 600; cursor: pointer; border: none; }
+.btn-primary { background: var(--green-primary); color: var(--white); }
+.results-section { background: var(--white); border-radius: var(--radius); padding: 1.5rem; }
